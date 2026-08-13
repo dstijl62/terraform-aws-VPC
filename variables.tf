@@ -81,3 +81,13 @@ variable "private_subnet2_name" {
   type        = string
   default     = "Private-Subnet-2"
 }
+
+variable "ami_id" {
+  description = "AMI ID for EC2 instances"
+  type        = string
+}
+
+variable "key_name" {
+  description = "EC2 key pair name"
+  type        = string
+}
